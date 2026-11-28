@@ -110,7 +110,7 @@ This project analyzes employee data using Microsoft Power BI. The interactive da
 
 ## 📂 Dataset
 
-⬇️ [View HR Analytics Raw Data](https://drive.google.com/drive/u/0/folders/1_dcX5GrVKjOZ3biUlvYWUH1995v4OYCw)
+⬇️ [View HR Analytics Raw Data](https://drive.google.com/drive/folders/1_dcX5GrVKjOZ3biUlvYWUH1995v4OYCw?usp=sharing)
 
 The dataset contains employee-related information used to analyze workforce distribution, attrition, salary, job roles, demographics, performance, and job satisfaction.
 
