@@ -72,7 +72,7 @@ This project analyzes employee data using Microsoft Power BI. The interactive da
 | Metric | Definition |
 |---|---|
 | Attrition Rate | Employees who left ÷ Total employees |
-| Promotion Rate | <write your exact DAX logic here> |
+| Promotion Rate | Promotion Rate% = DIVIDE([Promoted Employee], [Total Employee], 0) |
 | Avg Tenure | Average years at company |
 
 ---
