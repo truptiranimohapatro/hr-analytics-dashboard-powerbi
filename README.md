@@ -1,13 +1,13 @@
 
 # 👥 HR Analytics Dashboard
 
-An interactive Microsoft Power BI dashboard that explores employee attrition, workforce demographics, salary distribution, department performance, and job satisfaction.
+An interactive Microsoft Power BI dashboard that explores employee attrition, workforce demographics, salary distribution, department performance and job satisfaction.
 
 ---
 
 ## 🎯 Project Overview
 
-This project analyzes employee data using Microsoft Power BI. The interactive dashboard helps explore workforce distribution, employee attrition, salary trends, department-wise performance, and job satisfaction to understand organizational workforce patterns.
+This project analyzes employee data using Microsoft Power BI. The interactive dashboard helps explore workforce distribution, employee attrition, salary trends, department-wise performance and job satisfaction to understand organizational workforce patterns.
 
 ---
 
@@ -120,7 +120,7 @@ The dataset contains employee-related information used to analyze workforce dist
 
 **Trupti Rani Mohapatro**
 
-🔗 [LinkedIn](https://www.linkedin.com/in/truptiranimohapatro-99545a36a/) | 💻 [GitHub](https://github.com/truptiranimohapatro)
+🔗 [LinkedIn](https://www.linkedin.com/in/trupti-rani-mohapatro-99545a36a/?isSelfProfile=true) | 💻 [GitHub](https://github.com/truptiranimohapatro)
 
 ⭐ If you found this project useful, consider giving this repository a star!
 
