@@ -77,20 +77,19 @@ This project analyzes employee data using Microsoft Power BI. The interactive da
 
 ---
 
-## 🔍 Key Insights
+## 🔍 Key Insights & Recommendations
 
 **Overall**
 
 - The dataset contains 1,470 employees.
-- The overall employee attrition rate is approximately 16.1%.
+- The overall attrition rate is approximately 16.1%.
 - Around 83.9% of employees are retained.
 
 **Department Analysis**
 
-- R&D has the highest number of employees with 961 employees.
-- Sales has 446 employees.
-- HR has 63 employees.
-- Sales records the highest departmental attrition rate at 20.6%.
+- R&D has the most employees (961), followed by Sales (446) and HR (63).
+- **Sales has the highest attrition (20.6%)** vs 13.8% in R&D → prioritise retention
+  efforts in Sales (e.g., compensation review, career-path clarity).
 
 **Gender Diversity**
 
@@ -99,22 +98,22 @@ This project analyzes employee data using Microsoft Power BI. The interactive da
 
 **Age Group Analysis**
 
-- The 26–35 age group has the highest employee count with 606 employees.
-- The 36–45 age group follows with 468 employees.
+- The 26–35 age group is the largest with 606 employees, followed by 36–45 with 468.
 - The 55+ age group has the lowest representation with 47 employees.
+- **The workforce skews 26–35 (41%)**, with only 3% aged 55+ → plan for early-career
+  retention and long-term succession.
 
 **Job Satisfaction**
 
-- Satisfaction level 4 has the highest employee count with 459 employees.
-- Satisfaction level 3 follows with 442 employees.
-- The heatmap helps compare satisfaction levels across departments.
+- Satisfaction level 4 has the highest employee count (459), followed by level 3 (442).
+- **HR shows the weakest satisfaction:** 49.2% of HR employees rated satisfaction
+  Low or Medium, vs ~38% in Sales and R&D (HR has only 63 employees, so treat as directional).
 
 **Salary Analysis**
 
-- Managers have the highest displayed monthly income at approximately 17K.
-- Monthly income varies across different job roles.
-- The dashboard provides an overview of salary distribution and workforce compensation.
-
+- **Pay drops sharply below management:** Managers and Research Directors earn
+  ~16–17K/month vs ~3K for entry-level roles.
+- Monthly income varies widely across job roles.
 ---
 
 ## 📂 Dataset
