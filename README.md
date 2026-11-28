@@ -68,6 +68,15 @@ This project analyzes employee data using Microsoft Power BI. The interactive da
 
 ---
 
+## 📐 Metric Definitions
+| Metric | Definition |
+|---|---|
+| Attrition Rate | Employees who left ÷ Total employees |
+| Promotion Rate | <write your exact DAX logic here> |
+| Avg Tenure | Average years at company |
+
+---
+
 ## 🔍 Key Insights
 
 **Overall**
