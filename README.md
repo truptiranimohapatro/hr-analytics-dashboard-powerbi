@@ -11,9 +11,9 @@ This project analyzes employee data using Microsoft Power BI. The interactive da
 
 ---
 
-## 🖼️ Dashboard Preview
+## 📊 Dashboard Preview
 
-![HR Analytics Dashboard](HR%20Analytics%20Dashboard.jpeg)
+![HR Analytics Dashboard](Dashboard.jpg)
 
 ---
 
